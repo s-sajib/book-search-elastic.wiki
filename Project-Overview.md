@@ -1,7 +1,7 @@
 # Project Overview
 
 ## Architecture
-- **Frontend**: Next.js 14 with App Router
+- **Frontend**: Next.js 15 with App Router
 - **Search Engine**: Elasticsearch 9.1.2
 - **Data Model**: Books with full-text search capabilities
 - **Features**: Search, filtering, analytics, auto-completion
